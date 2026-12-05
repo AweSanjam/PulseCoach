@@ -9,3 +9,7 @@ Android app that exports your Health Connect data (steps, workouts, sleep, heart
 - Settings: send via the AI picker (default app optional) or the Android share menu; two-finger triple tap switches modes
 
 Requires Android 9+ (minSdk 29) with Health Connect.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
