@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/amoled_black">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Your profile" android:textStyle="bold"
+            android:textColor="@color/text_primary" android:textSize="26sp"/>
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:layout_marginBottom="16dp"
+            android:text="Used to compute BMI and tailor the coaching prompt"
+            android:textColor="@color/text_secondary" android:textSize="13sp"/>
+
+        <!-- Height: cm, or feet + inches -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="20dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Height" android:textColor="@color/text_secondary" android:textSize="13sp"/>
+
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="8dp" android:layout_marginBottom="12dp">
+                <TextView android:id="@+id/tvHeightCm"
+                    android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1"
+                    android:gravity="center" android:text="cm" android:textStyle="bold"
+                    android:background="@drawable/bg_pill_teal" android:textColor="@color/amoled_black"/>
+                <TextView android:id="@+id/tvHeightFtIn"
+                    android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1"
+                    android:gravity="center" android:text="ft + in" android:textStyle="bold"
+                    android:background="@drawable/bg_pill_outline" android:textColor="@color/text_primary"
+                    android:layout_marginStart="8dp"/>
+            </LinearLayout>
+
+            <!-- cm input -->
+            <LinearLayout android:id="@+id/heightCmRow" android:orientation="vertical"
+                android:layout_width="match_parent" android:layout_height="wrap_content">
+                <EditText android:id="@+id/heightInput"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="Height (cm)" android:textColor="@color/text_primary" android:textColorHint="@color/text_secondary"
+                    android:background="@drawable/bg_pill_outline" android:padding="12dp" android:inputType="numberDecimal"/>
+            </LinearLayout>
+
+            <!-- ft + in inputs -->
+            <LinearLayout android:id="@+id/heightFtInRow" android:orientation="horizontal"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone">
+                <EditText android:id="@+id/heightFt"
+                    android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                    android:hint="ft" android:textColor="@color/text_primary" android:textColorHint="@color/text_secondary"
+                    android:background="@drawable/bg_pill_outline" android:padding="12dp" android:inputType="number"/>
+                <EditText android:id="@+id/heightIn"
+                    android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                    android:hint="in" android:textColor="@color/text_primary" android:textColorHint="@color/text_secondary"
+                    android:background="@drawable/bg_pill_outline" android:padding="12dp" android:layout_marginStart="12dp"
+                    android:inputType="numberDecimal"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Weight: kg or lb -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="20dp"
+            android:layout_marginTop="16dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Weight" android:textColor="@color/text_secondary" android:textSize="13sp"/>
+
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="8dp" android:layout_marginBottom="12dp">
+                <TextView android:id="@+id/tvWeightKg"
+                    android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1"
+                    android:gravity="center" android:text="kg" android:textStyle="bold"
+                    android:background="@drawable/bg_pill_teal" android:textColor="@color/amoled_black"/>
+                <TextView android:id="@+id/tvWeightLb"
+                    android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1"
+                    android:gravity="center" android:text="lb" android:textStyle="bold"
+                    android:background="@drawable/bg_pill_outline" android:textColor="@color/text_primary"
+                    android:layout_marginStart="8dp"/>
+            </LinearLayout>
+
+            <EditText android:id="@+id/weightInput"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="Weight (kg)" android:textColor="@color/text_primary" android:textColorHint="@color/text_secondary"
+                android:background="@drawable/bg_pill_outline" android:padding="12dp" android:inputType="numberDecimal"/>
+        </LinearLayout>
+
+        <Button android:id="@+id/btnProfileNext"
+            android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/bg_pill_teal"
+            android:textColor="@color/amoled_black" android:textStyle="bold"
+            android:text="Next: dates"/>
+    </LinearLayout>
+</ScrollView>

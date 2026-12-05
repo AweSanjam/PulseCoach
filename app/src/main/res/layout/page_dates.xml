@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/amoled_black">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Date range" android:textStyle="bold"
+            android:textColor="@color/text_primary" android:textSize="26sp"/>
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="20dp"
+            android:layout_marginTop="16dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content">
+
+            <!-- Begin on the left, End on the right; tap either date to open the calendar -->
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Begin" android:textColor="@color/text_secondary" android:textSize="13sp"/>
+                    <TextView android:id="@+id/tvStart"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textColor="@color/teal_accent" android:textSize="34sp" android:textStyle="bold"
+                        android:paddingVertical="4dp" android:clickable="true" android:focusable="true"/>
+                    <TextView android:id="@+id/tvStartYear"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textColor="@color/text_secondary" android:textSize="14sp"/>
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:gravity="end" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="End" android:textColor="@color/text_secondary" android:textSize="13sp"/>
+                    <TextView android:id="@+id/tvEnd"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textColor="@color/teal_accent" android:textSize="34sp" android:textStyle="bold"
+                        android:paddingVertical="4dp" android:clickable="true" android:focusable="true"/>
+                    <TextView android:id="@+id/tvEndYear"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textColor="@color/text_secondary" android:textSize="14sp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Presets as circular buttons -->
+            <LinearLayout android:orientation="horizontal" android:gravity="center"
+                android:layout_marginTop="20dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:id="@+id/btnToday"
+                    android:layout_width="0dp" android:layout_height="68dp" android:layout_weight="1"
+                    android:gravity="center" android:text="Today" android:textSize="12sp" android:textStyle="bold"
+                    android:background="@drawable/bg_circle_outline" android:textColor="@color/text_primary"/>
+                <TextView android:id="@+id/btnWeek"
+                    android:layout_width="0dp" android:layout_height="68dp" android:layout_weight="1"
+                    android:gravity="center" android:text="Week" android:textSize="12sp" android:textStyle="bold"
+                    android:background="@drawable/bg_circle_outline" android:textColor="@color/text_primary"/>
+                <TextView android:id="@+id/btnTwoWeeks"
+                    android:layout_width="0dp" android:layout_height="68dp" android:layout_weight="1"
+                    android:gravity="center" android:text="2 Weeks" android:textSize="12sp" android:textStyle="bold"
+                    android:background="@drawable/bg_circle_outline" android:textColor="@color/text_primary"
+                    android:layout_marginStart="6dp"/>
+                <TextView android:id="@+id/btnMonth"
+                    android:layout_width="0dp" android:layout_height="68dp" android:layout_weight="1"
+                    android:gravity="center" android:text="Month" android:textSize="12sp" android:textStyle="bold"
+                    android:background="@drawable/bg_circle_outline" android:textColor="@color/text_primary"/>
+                <TextView android:id="@+id/btnYear"
+                    android:layout_width="0dp" android:layout_height="68dp" android:layout_weight="1"
+                    android:gravity="center" android:text="Year" android:textSize="12sp" android:textStyle="bold"
+                    android:background="@drawable/bg_circle_outline" android:textColor="@color/text_primary"/>
+            </LinearLayout>
+
+            <TextView android:id="@+id/rangeText"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="14dp" android:textSize="12sp" android:textColor="@color/text_secondary"
+                android:text="Today: just today  ·  Week: last 7 days  ·  Month: last 30 days  ·  Year: last 365 days"/>
+        </LinearLayout>
+
+        <Button android:id="@+id/btnDatesNext"
+            android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/bg_pill_teal"
+            android:textColor="@color/amoled_black" android:textStyle="bold"
+            android:text="Next: data"/>
+    </LinearLayout>
+</ScrollView>

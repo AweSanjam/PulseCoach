@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/amoled_black">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Data to include" android:textStyle="bold"
+            android:textColor="@color/text_primary" android:textSize="26sp"/>
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="20dp"
+            android:layout_marginTop="16dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content">
+
+            <CheckBox android:id="@+id/chkAll" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="All" android:textColor="@color/text_primary" android:checked="true" android:buttonTint="@color/teal_accent"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Everything below — the full picture for the coach"
+                android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginStart="32dp" android:layout_marginBottom="10dp"/>
+
+            <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@+id/gifSteps" android:layout_width="36dp" android:layout_height="36dp" android:layout_marginEnd="8dp"
+                    android:background="@color/amoled_black"/>
+                <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content">
+                    <CheckBox android:id="@+id/chkFitness" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Fitness" android:textColor="@color/text_primary" android:buttonTint="@color/teal_accent"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Steps, distance, calories — your daily activity baseline"
+                        android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginStart="32dp"/>
+                </LinearLayout>
+            </LinearLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider_dark" android:layout_marginVertical="10dp"/>
+
+            <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@+id/gifWorkouts" android:layout_width="36dp" android:layout_height="36dp" android:layout_marginEnd="8dp"
+                    android:background="@color/amoled_black" android:padding="4dp"
+                    android:src="@drawable/ic_workout" android:contentDescription="@null"/>
+                <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content">
+                    <CheckBox android:id="@+id/chkWorkouts" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Workouts" android:textColor="@color/text_primary" android:buttonTint="@color/green_accent"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Exercise sessions and active calories burned during them"
+                        android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginStart="32dp"/>
+                </LinearLayout>
+            </LinearLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider_dark" android:layout_marginVertical="10dp"/>
+
+            <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@+id/gifSleep" android:layout_width="36dp" android:layout_height="36dp" android:layout_marginEnd="8dp"
+                    android:background="@color/amoled_black"/>
+                <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content">
+                    <CheckBox android:id="@+id/chkSleep" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Sleep" android:textColor="@color/text_primary" android:buttonTint="@color/amber_accent"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Sleep sessions and stages — used for your recovery and readiness score"
+                        android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginStart="32dp"/>
+                </LinearLayout>
+            </LinearLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider_dark" android:layout_marginVertical="10dp"/>
+
+            <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@+id/gifHeart" android:layout_width="36dp" android:layout_height="36dp" android:layout_marginEnd="8dp"
+                    android:background="@color/amoled_black"/>
+                <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content">
+                    <CheckBox android:id="@+id/chkHeart" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Heart" android:textColor="@color/text_primary" android:buttonTint="@color/red_accent"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Heart rate, resting HR and SpO2 — trend and recovery signals"
+                        android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginStart="32dp"/>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <Button android:id="@+id/btnExport"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/bg_pill_teal"
+            android:textColor="@color/amoled_black"
+            android:textStyle="bold"
+            android:text="Export + Share with AI coach"/>
+    </LinearLayout>
+</ScrollView>
